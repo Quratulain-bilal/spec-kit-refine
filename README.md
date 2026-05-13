@@ -25,7 +25,7 @@ The Refine extension adds four commands that close the iteration gap:
 ## Installation
 
 ```bash
-specify extension add --from https://github.com/Quratulain-bilal/spec-kit-refine/archive/refs/tags/v1.0.0.zip
+specify extension add refine --from https://github.com/Quratulain-bilal/spec-kit-refine/archive/refs/tags/v1.0.0.zip
 ```
 
 ## Workflow
